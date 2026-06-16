@@ -1,0 +1,65 @@
+[
+  {
+    "id": "fine-grained-polarity",
+    "number": "01",
+    "title": "Fine-grained Polarity",
+    "icon": "pill",
+    "description": "Classify sentiment beyond positive, neutral, and negative with more precise polarity bands."
+  },
+  {
+    "id": "aspect-based-sentiment",
+    "number": "02",
+    "title": "Aspect Based Sentiment",
+    "icon": "flame",
+    "description": "Identify sentiment attached to specific entities, features, or topics in each text row."
+  },
+  {
+    "id": "emotion-detection",
+    "number": "03",
+    "title": "Emotion Detection",
+    "icon": "smile",
+    "description": "Detect emotional signals such as joy, frustration, anger, trust, and surprise."
+  },
+  {
+    "id": "intent-classification",
+    "number": "04",
+    "title": "Intent Classification",
+    "icon": "sparkles",
+    "description": "Group text by user intent, including purchase interest, complaint, request, and churn risk."
+  },
+  {
+    "id": "sarcasm-detection",
+    "number": "05",
+    "title": "Sarcasm Detection",
+    "icon": "badge",
+    "description": "Flag likely sarcastic, ironic, or contradictory comments before sentiment scoring."
+  },
+  {
+    "id": "keyword-scoring",
+    "number": "06",
+    "title": "Keyword Scoring",
+    "icon": "key",
+    "description": "Score high-value words and phrases that strongly influence sentiment or priority."
+  },
+  {
+    "id": "topic-modeling",
+    "number": "07",
+    "title": "Topic Modeling",
+    "icon": "folder",
+    "description": "Cluster related text into recurring themes for scanning and comparison."
+  },
+  {
+    "id": "temporal-trend",
+    "number": "08",
+    "title": "Temporal Trend",
+    "icon": "trend",
+    "description": "Track sentiment movement across time using the dataset timestamp column."
+  },
+  {
+    "id": "confidence-scoring",
+    "number": "09",
+    "title": "Confidence Scoring",
+    "icon": "target",
+    "description": "Estimate confidence for each model output so low-certainty rows can be reviewed."
+  }
+]

@@ -1,0 +1,456 @@
+{
+  "dataset": {
+    "fileName": "customer_reviews_q2.csv",
+    "entries": 2847,
+    "runtime": "4.3s"
+  },
+  "fineGrainedPolarity": {
+    "themeId": "fine-grained-polarity",
+    "title": "Fine-grained Polarity",
+    "insight": "The dataset is predominantly positive with 68% of entries classified as Positive or Very Positive. The Very Negative segment is small but concentrated around delivery and support complaints. Neutral entries likely represent transactional or factual responses with low emotional signal.",
+    "summary": [
+      {
+        "label": "total entries",
+        "value": "2,847"
+      },
+      {
+        "label": "positive or above",
+        "value": "68%"
+      },
+      {
+        "label": "negative or below",
+        "value": "14%"
+      },
+      {
+        "label": "neutral",
+        "value": "18%"
+      }
+    ],
+    "distribution": [
+      {
+        "label": "Very Positive",
+        "value": 34,
+        "tone": "strongPositive"
+      },
+      {
+        "label": "Positive",
+        "value": 34,
+        "tone": "positive"
+      },
+      {
+        "label": "Neutral",
+        "value": 18,
+        "tone": "neutral"
+      },
+      {
+        "label": "Negative",
+        "value": 9,
+        "tone": "negative"
+      },
+      {
+        "label": "Very Negative",
+        "value": 5,
+        "tone": "strongNegative"
+      }
+    ],
+    "filters": ["All entries", "Positive", "Negative", "Neutral"],
+    "footer": ["sentiment", "emotion", "intent", "confidence", "sarcasm flags"]
+  },
+  "aspectBasedSentiment": {
+    "themeId": "aspect-based-sentiment",
+    "title": "Aspect-Based Sentiment",
+    "insight": "Quality and Delivery are your strongest-performing aspects at 82% and 78% positive. Returns & Refunds is the most problematic area with 47% negative sentiment -- a clear action priority. Price shows a divided reaction; customers value the product but consider pricing a barrier.",
+    "filters": ["All entries", "Positive", "Negative", "Neutral"],
+    "footer": ["sentiment", "emotion", "intent", "confidence", "sarcasm flags"],
+    "aspects": [
+      {
+        "aspect": "Quality",
+        "positive": 82,
+        "neutral": 8,
+        "negative": 10,
+        "score": 82,
+        "keywords": "durable, excellent, sturdy"
+      },
+      {
+        "aspect": "Delivery",
+        "positive": 78,
+        "neutral": 7,
+        "negative": 15,
+        "score": 78,
+        "keywords": "fast, on-time, quick"
+      },
+      {
+        "aspect": "Support",
+        "positive": 55,
+        "neutral": 16,
+        "negative": 29,
+        "score": 55,
+        "keywords": "slow, helpful, rude"
+      },
+      {
+        "aspect": "Price",
+        "positive": 45,
+        "neutral": 18,
+        "negative": 37,
+        "score": 45,
+        "keywords": "expensive, overpriced, value"
+      },
+      {
+        "aspect": "Returns",
+        "positive": 38,
+        "neutral": 15,
+        "negative": 47,
+        "score": 38,
+        "keywords": "hassle, rejected, refund"
+      }
+    ]
+  },
+  "emotionDetection": {
+    "themeId": "emotion-detection",
+    "title": "Emotion Detection",
+    "insight": "Joy dominates at 42%, reflecting genuine satisfaction with the product. The Anger signal at 14% correlates strongly with support and returns complaints. Surprise appears in both positive contexts around unexpectedly good quality and negative contexts around unexpected charges. Disgust is minimal at 6%.",
+    "filters": ["All entries", "Positive", "Negative", "Neutral"],
+    "footer": ["sentiment", "emotion", "intent", "confidence", "sarcasm flags"],
+    "emotions": [
+      {
+        "label": "Joy",
+        "value": 42,
+        "tone": "joy"
+      },
+      {
+        "label": "Sadness",
+        "value": 18,
+        "tone": "sadness"
+      },
+      {
+        "label": "Anger",
+        "value": 14,
+        "tone": "anger"
+      },
+      {
+        "label": "Surprise",
+        "value": 12,
+        "tone": "surprise"
+      },
+      {
+        "label": "Fear",
+        "value": 8,
+        "tone": "fear"
+      },
+      {
+        "label": "Disgust",
+        "value": 6,
+        "tone": "disgust"
+      }
+    ]
+  },
+  "intentClassification": {
+    "themeId": "intent-classification",
+    "title": "Intent Classification",
+    "insight": "797 complaints require immediate prioritisation, particularly around returns and support wait times. The 626 suggestions contain actionable product improvement signals. The high compliment count provides strong testimonial material. 427 inquiries suggest FAQ content gaps that could be addressed proactively.",
+    "filters": ["All entries", "Positive", "Negative", "Neutral"],
+    "footer": ["sentiment", "emotion", "intent", "confidence", "sarcasm flags"],
+    "intents": [
+      {
+        "label": "Complaint",
+        "value": 28,
+        "tone": "complaint"
+      },
+      {
+        "label": "Compliment",
+        "value": 25,
+        "tone": "compliment"
+      },
+      {
+        "label": "Suggestion",
+        "value": 22,
+        "tone": "suggestion"
+      },
+      {
+        "label": "Inquiry",
+        "value": 15,
+        "tone": "inquiry"
+      },
+      {
+        "label": "General",
+        "value": 10,
+        "tone": "general"
+      }
+    ],
+    "actions": [
+      {
+        "label": "797 complaints",
+        "description": "review urgently",
+        "tone": "complaint"
+      },
+      {
+        "label": "626 suggestions",
+        "description": "product signals",
+        "tone": "suggestion"
+      },
+      {
+        "label": "711 compliments",
+        "description": "testimonials",
+        "tone": "compliment"
+      },
+      {
+        "label": "427 inquiries",
+        "description": "FAQ gaps",
+        "tone": "inquiry"
+      }
+    ]
+  },
+  "sarcasmDetection": {
+    "themeId": "sarcasm-detection",
+    "title": "Sarcasm Detection",
+    "insight": "143 entries are flagged as likely sarcastic. Without exclusion these would inflate the positive sentiment score by approximately +3.2 percentage points. Most sarcastic entries relate to delivery delays and support response times. Recommend excluding these from aggregate calculations for accurate results.",
+    "filters": ["All entries", "Positive", "Negative", "Neutral"],
+    "footer": ["sentiment", "emotion", "intent", "confidence", "sarcasm flags"],
+    "summary": {
+      "flagged": 143,
+      "label": "sarcastic entries flagged",
+      "share": "5% of dataset"
+    },
+    "examples": [
+      {
+        "text": "Oh great, the package arrived only 3 weeks late. Absolutely fantastic service.",
+        "confidence": 91,
+        "originalLabel": "Positive",
+        "correctedLabel": "Negative"
+      },
+      {
+        "text": "Yeah, because waiting 2 hours for support is totally acceptable in 2024.",
+        "confidence": 87,
+        "originalLabel": "Neutral",
+        "correctedLabel": "Negative"
+      },
+      {
+        "text": "Sure, the return policy is SO customer-friendly. Loved jumping through 12 hoops.",
+        "confidence": 83,
+        "originalLabel": "Positive",
+        "correctedLabel": "Negative"
+      }
+    ]
+  },
+  "keywordScoring": {
+    "themeId": "keyword-scoring",
+    "title": "Keyword Scoring",
+    "insight": "\"excellent\" is the single strongest positive driver with a score of 0.90, appearing in 812 entries. On the negative side, \"loss\" and \"expensive\" account for the bulk of dissatisfaction signals. Notably, \"recommend\" appears frequently and positively -- a strong advocacy indicator worth highlighting in marketing.",
+    "filters": ["All entries", "Positive", "Negative", "Neutral"],
+    "footer": ["sentiment", "emotion", "intent", "confidence", "sarcasm flags"],
+    "positiveKeywords": [
+      {
+        "label": "excellent",
+        "score": 0.9
+      },
+      {
+        "label": "fast",
+        "score": 0.83
+      },
+      {
+        "label": "reliable",
+        "score": 0.74
+      },
+      {
+        "label": "recommend",
+        "score": 0.68
+      },
+      {
+        "label": "quality",
+        "score": 0.62
+      }
+    ],
+    "negativeKeywords": [
+      {
+        "label": "loss",
+        "score": 0.8
+      },
+      {
+        "label": "expensive",
+        "score": 0.72
+      },
+      {
+        "label": "slow",
+        "score": 0.65
+      },
+      {
+        "label": "broken",
+        "score": 0.58
+      },
+      {
+        "label": "delayed",
+        "score": 0.51
+      }
+    ],
+    "cloud": [
+      {
+        "label": "excellent",
+        "tone": "positive",
+        "weight": 3
+      },
+      {
+        "label": "loss",
+        "tone": "negative",
+        "weight": 2
+      },
+      {
+        "label": "fast",
+        "tone": "positive",
+        "weight": 2
+      },
+      {
+        "label": "neutral",
+        "tone": "neutral",
+        "weight": 1
+      },
+      {
+        "label": "expensive",
+        "tone": "negative",
+        "weight": 3
+      },
+      {
+        "label": "helpful",
+        "tone": "positive",
+        "weight": 1
+      },
+      {
+        "label": "reliable",
+        "tone": "positive",
+        "weight": 3
+      },
+      {
+        "label": "slow",
+        "tone": "negative",
+        "weight": 1
+      },
+      {
+        "label": "recommend",
+        "tone": "positive",
+        "weight": 2
+      },
+      {
+        "label": "broken",
+        "tone": "negative",
+        "weight": 1
+      },
+      {
+        "label": "quality",
+        "tone": "positive",
+        "weight": 1
+      },
+      {
+        "label": "delayed",
+        "tone": "negative",
+        "weight": 1
+      }
+    ]
+  },
+  "topicModeling": {
+    "themeId": "topic-modeling",
+    "title": "Topic Modeling",
+    "insight": "8 themes identified across the dataset. Shipping & Delivery and User Experience are the strongest positive topics. Returns & Refunds is the most negative topic at 47% negative and should be treated as a priority risk area. Customer Support shows a near-even split -- an opportunity for targeted improvement.",
+    "filters": ["All entries", "Positive", "Negative", "Neutral"],
+    "footer": ["sentiment", "emotion", "intent", "confidence", "sarcasm flags"],
+    "topics": [
+      {
+        "number": "01",
+        "title": "Shipping & Delivery",
+        "keywords": "fast, tracking, arrived, delay, packaging, courier",
+        "positive": 72,
+        "negative": 13
+      },
+      {
+        "number": "02",
+        "title": "Product Quality",
+        "keywords": "durable, broken, material, build, quality, defect",
+        "positive": 63,
+        "negative": 17
+      },
+      {
+        "number": "03",
+        "title": "Customer Support",
+        "keywords": "response, helpful, rude, wait, resolved, agent",
+        "positive": 44,
+        "negative": 38
+      },
+      {
+        "number": "04",
+        "title": "Pricing & Value",
+        "keywords": "price, expensive, worth, cheap, deal, overpriced",
+        "positive": 48,
+        "negative": 32
+      },
+      {
+        "number": "05",
+        "title": "User Experience",
+        "keywords": "easy, confusing, setup, interface, intuitive, steps",
+        "positive": 69,
+        "negative": 13
+      },
+      {
+        "number": "06",
+        "title": "Returns & Refunds",
+        "keywords": "refund, return, policy, exchange, rejected, hassle",
+        "positive": 38,
+        "negative": 47
+      }
+    ]
+  },
+  "temporalTrend": {
+    "themeId": "temporal-trend",
+    "title": "Temporal Trend",
+    "insight": "Sentiment was consistently positive from January to March. A negativity spike in May coincides with a likely supply chain or support incident. Recovery is visible from June onward. The dataset shows an overall improving trajectory heading into August, suggesting corrective actions may have taken effect.",
+    "filters": ["All entries", "Positive", "Negative", "Neutral"],
+    "footer": ["sentiment", "emotion", "intent", "confidence", "sarcasm flags"],
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"],
+    "positive": [68, 71, 72, 69, 52, 59, 66, 71],
+    "negative": [22, 24, 26, 27, 52, 35, 24, 22],
+    "annotation": {
+      "month": "May",
+      "label": "Negativity spike"
+    }
+  },
+  "confidenceScoring": {
+    "themeId": "confidence-scoring",
+    "title": "Confidence Scoring",
+    "insight": "The model is highly confident in 94 entries on average with an 87% average confidence. However, 94 entries score below 60% -- these are borderline cases, often short or ambiguous entries such as \"it's fine\" or \"okay I guess\". These should be flagged for manual review before drawing conclusions. Confidence is included in all CSV exports.",
+    "filters": ["All entries", "Positive", "Negative", "Neutral"],
+    "footer": ["sentiment", "emotion", "intent", "confidence", "sarcasm flags"],
+    "summary": [
+      {
+        "value": "87%",
+        "label": "avg confidence"
+      },
+      {
+        "value": "94 entries",
+        "label": "below 60%"
+      }
+    ],
+    "rows": [
+      {
+        "entry": "Great product, fast delivery...",
+        "sentiment": "Very Positive",
+        "emotion": "Joy",
+        "intent": "Compliment",
+        "confidence": 94,
+        "flag": "-"
+      },
+      {
+        "entry": "Oh sure, totally worth it...",
+        "sentiment": "Negative",
+        "emotion": "Anger",
+        "intent": "Complaint",
+        "confidence": 86,
+        "flag": "Sarcasm"
+      },
+      {
+        "entry": "It's fine I guess...",
+        "sentiment": "Neutral",
+        "emotion": "-",
+        "intent": "General",
+        "confidence": 54,
+        "flag": "Low"
+      }
+    ]
+  }
+}
